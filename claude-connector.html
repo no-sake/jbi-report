@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Use JBI Report in Claude | JBI Report</title>
+<meta name="description" content="Connect JBI Report to Claude to look up a Japanese company in the official Corporate Number register and request an English credit assessment.">
+<link rel="canonical" href="https://jbireport.com/claude-connector">
+<link rel="icon" type="image/x-icon" href="/JBI%20favicon%2016%20x%2016.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/JBI%20favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/JBI%20favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/JBI%20apple-touch-icon.png">
+<meta property="og:title" content="Use JBI Report in Claude | JBI Report">
+<meta property="og:description" content="Connect JBI Report to Claude to look up a Japanese company in the official Corporate Number register and request an English credit assessment.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jbireport.com/claude-connector">
+<meta property="og:site_name" content="JBI Report">
+<meta name="twitter:card" content="summary">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-09BVBP5ZFY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-09BVBP5ZFY');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">JBI<span>.</span>Report</a>
+  <ul class="nav-links">
+    <li><a href="/report">The Report</a></li>
+    <li><a href="/guides/japanese-private-company-credit-check">Guides</a></li>
+    <li><a href="/#pricing">Pricing</a></li>
+    <li><a href="/#order" class="nav-cta">Request a Report</a></li>
+  </ul>
+  <button class="hamburger" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/report">The Report</a>
+  <a href="/guides/japanese-private-company-credit-check">Guides</a>
+  <a href="/#pricing">Pricing</a>
+  <a href="/#order" style="color:var(--gold)">Request a Report</a>
+</div>
+
+<main class="article">
+  <div class="section-tag">Connector</div>
+<h1>Use JBI Report in Claude</h1>
+<p>The JBI Report connector lets Claude look up a Japanese company in Japan&#x27;s official Corporate Number register and, if you ask, send us a request for a JBI Report. The lookup is free. No account is needed.</p>
+<h2>What Claude can do with it</h2>
+<table>
+<tr><th>Tool</th><th>What it does</th><th>Changes anything?</th></tr>
+<tr><td>Look up a Japanese company</td><td>Finds a company by its 13-digit corporate number or by name and returns its registered name, head office address, entity type and change history</td><td>No</td></tr>
+<tr><td>Get JBI Report plans and pricing</td><td>Returns the Standard and Premium plans with price and delivery time</td><td>No</td></tr>
+<tr><td>Get a JBI Report sample</td><td>Returns the report outline and links to the sample PDFs</td><td>No</td></tr>
+<tr><td>Submit a JBI Report request</td><td>Sends your request to JBI Report by email</td><td>Yes. It sends one request on your behalf</td></tr>
+</table>
+<h2>How to connect</h2>
+<ol>
+<li>In Claude&#x27;s settings, add a custom connector and enter the server URL <code>https://mcp.jbireport.com/mcp</code>.</li>
+<li>Select Add. There is nothing to sign in to. Once JBI Report is listed in Claude&#x27;s connectors directory, you will also be able to find it there by name.</li>
+</ol>
+<h2>Things to try</h2>
+<ul>
+<li>&quot;Look up the Japanese company with corporate number 1180301018771.&quot;</li>
+<li>&quot;Is there a registered Japanese company called ○○株式会社 in Osaka?&quot;</li>
+<li>&quot;What does a JBI Report cost and how long does it take?&quot;</li>
+<li>&quot;Request a Standard JBI Report on this company. My email is name@example.com.&quot;</li>
+</ul>
+<h2>What the lookup does and does not show</h2>
+<p>The lookup uses the National Tax Agency&#x27;s public Corporate Number register. It confirms that a company is registered and shows its official name and address. It does not show financial results, shareholders or credit information.</p>
+<p>The register matches a company&#x27;s registered Japanese name or an English name the company has filed. Most companies, including many large ones, have not filed an English name, so a search by English name often finds nothing. If that happens, look for the Japanese name or address on the company&#x27;s website, invoices or contracts, or ask the company for its 13-digit corporate number. If neither is available, you can still request a report with the English name and the company&#x27;s city, address or website, and we will identify the company.</p>
+<p class="notice">This service uses information obtained through the National Tax Agency Corporate Number System Web-API, but its content is not guaranteed by the National Tax Agency.<br>このサービスは、国税庁法人番号システムのWeb-API機能を利用して取得した情報をもとに作成しているが、サービスの内容は国税庁によって保証されたものではない。</p>
+<h2>Requesting a report</h2>
+<p>Claude asks you to confirm the details before it sends a request. No payment is taken through the connector. We reply by email within 1–2 business days to confirm whether we can prepare the report, and invoice only after that. To keep the service available, the connector accepts a limited number of requests per day. If the limit has been reached, please use the <a href="/#order">request form</a>.</p>
+<h2>Privacy and support</h2>
+<p>See our <a href="/privacy">privacy policy</a>. For help, contact <a href="mailto:info@jkplanning.net">info@jkplanning.net</a>.</p>
+<p class="reviewed">Last reviewed: 12 December 2026.</p>
+
+  <div class="article-cta">
+    <a href="/#order" class="btn-primary">Request a Report</a>
+    <a href="/report" class="btn-secondary">What a report covers</a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">JBI<span>.</span>Report</div>
+      <p class="footer-tagline">Japan Business Intelligence — Private Company Specialists<br>for companies worldwide.<br>Based in Auckland, New Zealand.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="/report">What a JBI Report covers</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/#order">Request a Report</a></li>
+        <li><a href="/claude-connector">Use JBI Report in Claude</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Guides</h4>
+      <ul>
+        <li><a href="/guides/japanese-private-company-credit-check">Credit checks on Japanese private companies</a></li>
+        <li><a href="/guides/japan-company-public-records">Free public records in Japan</a></li>
+        <li><a href="/guides/japan-counterparty-checklist">Ten checks before trading</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="/#order">Submit an enquiry</a></li>
+        <li><a href="https://www.jkplanning.net/" target="_blank" rel="noopener noreferrer">JK Planning Ltd</a></li>
+        <li><a href="/privacy">Privacy policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 JK Planning Ltd. All rights reserved.</span>
+    <span>Auckland, New Zealand</span>
+  </div>
+</footer>
+
+</body>
+</html>
